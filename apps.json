@@ -1,0 +1,81 @@
+{
+  "name": "GoldensHQ",
+  "subtitle": "iOS apps by GoldensHQ",
+  "description": "AltStore source for GoldensHQ projects: GoldenNugget Mobile and WorstGestalt.",
+  "iconURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
+  "headerURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
+  "website": "https://github.com/GoldensHQ",
+  "tintColor": "#F5A623",
+  "nsfw": false,
+  "sourceURL": "https://goldenshq.github.io/apps.json",
+  "featuredApps": [
+    "com.awesomenull.goldennugget",
+    "com.awesomenull.worstgestalt"
+  ],
+  "apps": [
+    {
+      "name": "GoldenNugget Mobile",
+      "bundleIdentifier": "com.awesomenull.goldennugget",
+      "developerName": "GoldensHQ",
+      "subtitle": "Unlock the fullest potential of your device, without PC",
+      "localizedDescription": "Unlock the fullest potential of your device, with iOS 27 support! Customize your device with animated wallpapers, disable pesky daemons, and more. Runs on your iPhone without a computer.",
+      "iconURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "9.7.10",
+          "buildVersion": "12",
+          "date": "2026-11-26",
+          "localizedDescription": "GoldenNugget Mobile 9.7.10",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.10/GoldenNuggetMobile.ipa",
+          "size": 16476579,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.iokit-user-client-class",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "GoldenNugget publishes an iOS 27 wireless pairing service on the local network so this iPhone can pair with itself and generate its own pairing file without a computer.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "GoldenNugget uses background location events to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
+          "NSLocationWhenInUseUsageDescription": "GoldenNugget uses background location events only to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
+          "NSPhotoLibraryAddUsageDescription": "GoldenNugget restores your backed-up photos and videos into the photo library.",
+          "NSPhotoLibraryUsageDescription": "GoldenNugget backs up your photos and videos into this app's container so they can be restored after a reset."
+        }
+      }
+    },
+    {
+      "name": "WorstGestalt",
+      "bundleIdentifier": "com.awesomenull.worstgestalt",
+      "developerName": "GoldensHQ",
+      "subtitle": "On-device MobileGestalt editor for iOS 26/27",
+      "localizedDescription": "Edit hidden device features on your iPhone with a tap. WorstGestalt is an on-device editor for MobileGestalt — the system database Apple uses to decide which hardware/software features your phone has. Enable Dynamic Island, Always-On Display, Boot Chime and more. Not a jailbreak.",
+      "iconURL": "https://goldenshq.github.io/assets/icons/worstgestalt.png",
+      "tintColor": "#8A2BE2",
+      "category": "developer",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-11-27",
+          "localizedDescription": "Initial release",
+          "downloadURL": "https://github.com/GoldensHQ/worstgestalt/releases/download/2.0/worsegestalt.ipa",
+          "size": 2139019,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
