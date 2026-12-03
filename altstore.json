@@ -1,7 +1,7 @@
 {
   "name": "GoldensHQ",
   "subtitle": "iOS apps by GoldensHQ",
-  "description": "AltStore source for GoldensHQ projects: GoldenNugget Mobile and WorstGestalt.",
+  "description": "AltStore source for GoldensHQ projects: Henge Remastered, GoldenNugget Mobile, and WorstGestalt.",
   "iconURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
   "headerURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
   "website": "https://github.com/GoldensHQ",
@@ -9,10 +9,45 @@
   "nsfw": false,
   "sourceURL": "https://goldenshq.github.io/altstore.json",
   "featuredApps": [
+    "com.henge.app",
     "com.awesomenull.goldennugget",
     "com.awesomenull.worstgestalt"
   ],
   "apps": [
+    {
+      "name": "Henge Remastered",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "GoldensHQ",
+      "subtitle": "macOS on your iPhone and iPad.",
+      "localizedDescription": "Henge Remastered runs macOS on iPhone and iPad. Download Apple's restore image and install on-device — no Mac required. Enable JIT, pick a macOS in Install, and go. Needs iOS 17+, A14/M1 or newer, and about 43 GB free for Sequoia (less for Sonoma/Ventura).",
+      "iconURL": "https://goldenshq.github.io/assets/icons/henge.png",
+      "tintColor": "#2E6BFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "102",
+          "date": "2026-12-03",
+          "localizedDescription": "Henge Remastered 0.3.0 beta 2 — Safari on macOS 27, JIT launch freezes fixed, portrait session settle, Install OS icons.",
+          "downloadURL": "https://raw.githubusercontent.com/GoldensHQ/goldenshq.github.io/main/assets/Henge.ipa",
+          "size": 7729986,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "dynamic-codesigning",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.kernel.extended-virtual-addressing"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer.",
+          "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown."
+        }
+      }
+    },
     {
       "name": "GoldenNugget Mobile",
       "bundleIdentifier": "com.awesomenull.goldennugget",
