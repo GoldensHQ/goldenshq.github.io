@@ -1,0 +1,41 @@
+name: Update AltStore source
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-altsource
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Pull latest releases into apps.json / altstore.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-source.mjs
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- apps.json altstore.json index.html assets/Henge.ipa; then
+            echo "Source already up to date; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps.json altstore.json index.html assets/Henge.ipa
+          git commit -m "Update AltStore source from latest app releases"
+          git push
