@@ -33,10 +33,9 @@ const RAW_BASE = "https://raw.githubusercontent.com/GoldensHQ/goldenshq.github.i
  */
 const APPS = [
   {
-    bundleIdentifier: "com.henge.app",
+    bundleIdentifier: "com.goldenshq.henge",
     repo: "GoldensHQ/HengeRemastered",
     asset: "Henge.ipa",
-    mirror: "assets/Henge.ipa",
   },
   {
     bundleIdentifier: "com.awesomenull.goldennugget",

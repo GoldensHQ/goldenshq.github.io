@@ -9,29 +9,29 @@
   "nsfw": false,
   "sourceURL": "https://goldenshq.github.io/altstore.json",
   "featuredApps": [
-    "com.henge.app",
+    "com.goldenshq.henge",
     "com.awesomenull.goldennugget",
     "com.awesomenull.worstgestalt"
   ],
   "apps": [
     {
       "name": "Henge Remastered",
-      "bundleIdentifier": "com.henge.app",
+      "bundleIdentifier": "com.goldenshq.henge",
       "developerName": "GoldensHQ",
       "subtitle": "macOS on your iPhone and iPad.",
       "localizedDescription": "Henge Remastered runs macOS on iPhone and iPad. Download Apple's restore image and install on-device — no Mac required. Enable JIT, pick a macOS in Install, and go. Needs iOS 17+, A14/M1 or newer, and about 43 GB free for Sequoia (less for Sonoma/Ventura).",
-      "iconURL": "https://goldenshq.github.io/assets/icons/henge.png",
+      "iconURL": "https://goldenshq.github.io/assets/icons/henge-beta3.png",
       "tintColor": "#2E6BFF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
           "version": "0.3.0",
-          "buildVersion": "102",
-          "date": "2026-12-03",
-          "localizedDescription": "Henge Remastered 0.3.0 beta 2 — Safari on macOS 27, JIT launch freezes fixed, portrait session settle, Install OS icons.",
-          "downloadURL": "https://raw.githubusercontent.com/GoldensHQ/goldenshq.github.io/main/assets/Henge.ipa",
-          "size": 7729986,
+          "buildVersion": "103",
+          "date": "2026-12-05",
+          "localizedDescription": "Henge Remastered 0.3.0 beta 3 — Mac snapshots, Storage tab, installation checks, and a new app icon.",
+          "downloadURL": "https://github.com/GoldensHQ/HengeRemastered/releases/download/0.3.0-beta.3/Henge.ipa",
+          "size": 7724867,
           "minOSVersion": "17.0"
         }
       ],
