@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "PORT=3000 bun run index.html",
+    "dev": "PORT=3000 bun scripts/dev.mjs",
     "update": "node scripts/update-source.mjs",
     "update:bun": "bun scripts/update-source.mjs"
   }
