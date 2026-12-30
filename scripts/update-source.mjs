@@ -38,7 +38,7 @@ const APPS = [
     asset: "Henge.ipa",
   },
   {
-    bundleIdentifier: "com.awesomenull.goldennugget",
+    bundleIdentifier: "com.goldenshq.goldennuggetmobile",
     repo: "GoldensHQ/GoldenNugget-mobile",
     assetPattern: /^GoldenNuggetMobile\.ipa$/i,
   },
@@ -336,14 +336,20 @@ function syncSource(filePath, updates) {
   return changes;
 }
 
-function syncIndexLabels(labels) {
+function syncIndexLabels(labels, downloads) {
   const filePath = join(ROOT, "index.html");
   const original = readFileSync(filePath, "utf8");
-  const next = original.replace(
-    /(<span data-app-version="([^"]+)">)[\s\S]*?(<\/span>)/g,
-    (match, open, bundleIdentifier, close) =>
-      labels.has(bundleIdentifier) ? `${open}${labels.get(bundleIdentifier)}${close}` : match,
-  );
+  const next = original
+    .replace(
+      /(<span data-app-version="([^"]+)">)[\s\S]*?(<\/span>)/g,
+      (match, open, bundleIdentifier, close) =>
+        labels.has(bundleIdentifier) ? `${open}${labels.get(bundleIdentifier)}${close}` : match,
+    )
+    .replace(
+      /(<a\b[^>]*data-app-download="([^"]+)"[^>]*href=")[^"]*(")/g,
+      (match, open, bundleIdentifier, close) =>
+        downloads.has(bundleIdentifier) ? `${open}${downloads.get(bundleIdentifier)}${close}` : match,
+    );
   if (next !== original) {
     writeFileSync(filePath, next);
   }
@@ -354,6 +360,7 @@ async function main() {
   const newest = newestEntries();
   const updates = new Map();
   const labels = new Map();
+  const downloads = new Map();
   const failures = [];
 
   try {
@@ -362,6 +369,9 @@ async function main() {
         const update = await resolveUpdate(app, tempDir, newest.get(app.bundleIdentifier));
         if (update.version && update.tag) {
           labels.set(app.bundleIdentifier, versionLabel(update.version, update.tag));
+        }
+        if (update.downloadURL) {
+          downloads.set(app.bundleIdentifier, update.downloadURL);
         }
         if (update.stale) {
           console.warn(`! ${app.repo}: release ${update.version} is older than the listed entry; skipped`);
@@ -387,7 +397,7 @@ async function main() {
       changes.add(change);
     }
   }
-  syncIndexLabels(labels);
+  syncIndexLabels(labels, downloads);
 
   if (changes.size === 0) {
     console.log("Source already up to date.");

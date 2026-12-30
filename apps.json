@@ -10,7 +10,7 @@
   "sourceURL": "https://goldenshq.github.io/apps.json",
   "featuredApps": [
     "com.goldenshq.henge",
-    "com.awesomenull.goldennugget",
+    "com.goldenshq.goldennuggetmobile",
     "com.awesomenull.worstgestalt"
   ],
   "apps": [
@@ -50,7 +50,7 @@
     },
     {
       "name": "GoldenNugget Mobile",
-      "bundleIdentifier": "com.awesomenull.goldennugget",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
       "developerName": "GoldensHQ",
       "subtitle": "Unlock the fullest potential of your device, without PC",
       "localizedDescription": "Unlock the fullest potential of your device, with iOS 27 support! Customize your device with animated wallpapers, disable pesky daemons, and more. Runs on your iPhone without a computer.",
@@ -59,6 +59,15 @@
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "10.2",
+          "buildVersion": "15",
+          "date": "2026-12-28",
+          "localizedDescription": "GoldenNugget Mobile 10.2 — Add more daemons",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+          "size": 10914474,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "9.7.10",
           "buildVersion": "12",
