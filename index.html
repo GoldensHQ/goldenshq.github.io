@@ -3,52 +3,283 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GoldensHQ AltSource</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; }
-    h1 { font-size: 28px; }
-    .btn { display: inline-block; background: #F5A623; color: #fff; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; margin: 12px 0; }
-    .btn:hover { opacity: 0.9; }
-    code { background: #f2f2f2; padding: 2px 6px; border-radius: 4px; }
-    ul { line-height: 1.6; }
-    .app { display: flex; align-items: center; gap: 12px; margin: 16px 0; }
-    .app img { width: 60px; height: 60px; border-radius: 14px; }
-  </style>
+  <title>GoldensHQ — iOS Customization &amp; Open-Source Tools</title>
+  <meta name="description" content="Official home and AltStore/SideStore source for GoldensHQ projects: GoldenNugget, GoldenNugget Mobile, Henge Remastered, WorstGestalt, and open-source iOS tooling.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoldensHQ — iOS Customization &amp; Open-Source Tools">
+  <meta property="og:description" content="Official website and AltStore/SideStore source for GoldenNugget, Henge Remastered, WorstGestalt, and ecosystem tools.">
+  <meta property="og:url" content="https://goldenshq.github.io/">
+  <meta property="og:image" content="https://goldenshq.github.io/assets/icons/goldennugget.png">
+  <meta name="theme-color" content="#0d0e11">
+  <link rel="icon" type="image/png" href="assets/icons/goldennugget.png">
+  <link rel="apple-touch-icon" href="assets/icons/goldennugget.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>GoldensHQ AltSource</h1>
-  <p>AltStore source for GoldensHQ iOS projects. Add this source to AltStore / SideStore to install and update the apps below.</p>
-  <a class="btn" href="altstore://add-source?url=https://goldenshq.github.io/apps.json">Add to AltStore</a>
-  <p>Or add manually: <code>https://goldenshq.github.io/apps.json</code></p>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" id="brand-link" href="./">
+        <img src="assets/icons/goldennugget.png" alt="GoldensHQ logo" width="28" height="28">
+        <span>GoldensHQ</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a id="nav-projects" href="#projects">Projects</a>
+        <a id="nav-altsource" href="#altsource">AltStore</a>
+        <a id="nav-tools" href="#tools">Tools</a>
+        <a id="nav-github" href="https://github.com/GoldensHQ" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>Apps</h2>
-  <div class="app">
-    <img src="assets/icons/henge-beta3.png" alt="Henge Remastered">
-    <div>
-      <strong>Henge Remastered</strong> — <span data-app-version="com.goldenshq.henge">0.3.0 (beta 3)</span><br>
-      macOS on your iPhone and iPad.
-    </div>
-  </div>
-  <div class="app">
-    <img src="assets/icons/goldennugget.png" alt="GoldenNugget Mobile">
-    <div>
-      <strong>GoldenNugget Mobile</strong> — <span data-app-version="com.awesomenull.goldennugget">9.7.10</span><br>
-      Unlock the fullest potential of your device, without PC.
-    </div>
-  </div>
-  <div class="app">
-    <img src="assets/icons/worstgestalt.png" alt="WorstGestalt">
-    <div>
-      <strong>WorstGestalt</strong> — <span data-app-version="com.awesomenull.worstgestalt">2.0</span><br>
-      On-device MobileGestalt editor for iOS 26/27.
-    </div>
-  </div>
+  <main id="main-content">
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <h1>Open-source iOS customization and tooling.</h1>
+        <p class="hero-subtitle">
+          Home of GoldenNugget, GoldenNugget Mobile, Henge Remastered, WorstGestalt, and the official AltStore / SideStore source maintained by GoldensHQ.
+        </p>
+        <div class="actions-row">
+          <a class="btn btn-primary" id="hero-download-gn" href="https://github.com/GoldensHQ/GoldenNugget/releases/latest" target="_blank" rel="noopener noreferrer">Download GoldenNugget</a>
+          <a class="btn btn-secondary" id="hero-add-altstore" href="altstore://add-source?url=https://goldenshq.github.io/apps.json">Add to AltStore</a>
+          <a class="btn btn-ghost" id="hero-browse-github" href="https://github.com/GoldensHQ" target="_blank" rel="noopener noreferrer">Browse GitHub</a>
+        </div>
+      </div>
+    </section>
 
-  <h2>Notes</h2>
-  <ul>
-    <li>Henge Remastered needs iOS 17+. GoldenNugget / WorstGestalt need iOS 26+.</li>
-    <li>Apps are unsigned; AltStore/SideStore signs them on install.</li>
-    <li>Source JSON: <a href="apps.json">apps.json</a> (also <a href="altstore.json">altstore.json</a>).</li>
-  </ul>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="projects-title">Flagship Projects</h2>
+          <p>Desktop and on-device apps built for modern iOS and iPadOS releases.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" id="project-goldennugget">
+            <div class="project-top">
+              <img class="app-icon" src="assets/icons/goldennugget.png" alt="GoldenNugget icon" width="56" height="56">
+              <div class="project-heading">
+                <h3>GoldenNugget</h3>
+                <div class="project-meta">
+                  <span>Desktop · Windows, macOS, Linux</span>
+                  <span>·</span>
+                  <span>iOS 17–27</span>
+                </div>
+              </div>
+            </div>
+            <p class="project-desc">
+              Full desktop customization suite for iPhone and iPad with tweaks, PosterBoard wallpapers, daemon controls, status bar overrides, presets, and iOS 27 support.
+            </p>
+            <div class="project-links">
+              <a class="text-link" id="link-gn-releases" href="https://github.com/GoldensHQ/GoldenNugget/releases/latest" target="_blank" rel="noopener noreferrer">Latest release →</a>
+              <a class="text-link text-link-muted" id="link-gn-repo" href="https://github.com/GoldensHQ/GoldenNugget" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="text-link text-link-muted" id="link-gn-docs" href="https://goldennugget.vercel.app/" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-goldennugget-mobile">
+            <div class="project-top">
+              <img class="app-icon" src="assets/icons/goldennugget.png" alt="GoldenNugget Mobile icon" width="56" height="56">
+              <div class="project-heading">
+                <h3>GoldenNugget Mobile</h3>
+                <div class="project-meta">
+                  <span class="version-tag"><span data-app-version="com.awesomenull.goldennugget">9.7.10</span></span>
+                  <span>iOS 26+</span>
+                </div>
+              </div>
+            </div>
+            <p class="project-desc">
+              Unlock the fullest potential of your device without a PC. Apply animated wallpapers, disable background daemons, and manage tweaks directly on your iPhone.
+            </p>
+            <div class="project-links">
+              <a class="text-link" id="link-gnm-releases" href="https://github.com/GoldensHQ/GoldenNugget-mobile/releases/latest" target="_blank" rel="noopener noreferrer">Releases →</a>
+              <a class="text-link text-link-muted" id="link-gnm-repo" href="https://github.com/GoldensHQ/GoldenNugget-mobile" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-henge">
+            <div class="project-top">
+              <img class="app-icon" src="assets/icons/henge-beta3.png" alt="Henge Remastered icon" width="56" height="56">
+              <div class="project-heading">
+                <h3>Henge Remastered</h3>
+                <div class="project-meta">
+                  <span class="version-tag"><span data-app-version="com.goldenshq.henge">0.3.0 (beta 3)</span></span>
+                  <span>iOS 17+ · A14+ / M1+</span>
+                </div>
+              </div>
+            </div>
+            <p class="project-desc">
+              Run macOS on your iPhone and iPad. Download Apple's restore image and install on-device with snapshots, storage management, and no Mac required.
+            </p>
+            <div class="project-links">
+              <a class="text-link" id="link-henge-releases" href="https://github.com/GoldensHQ/HengeRemastered/releases/latest" target="_blank" rel="noopener noreferrer">Releases →</a>
+              <a class="text-link text-link-muted" id="link-henge-repo" href="https://github.com/GoldensHQ/HengeRemastered" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-worstgestalt">
+            <div class="project-top">
+              <img class="app-icon" src="assets/icons/worstgestalt.png" alt="WorstGestalt icon" width="56" height="56">
+              <div class="project-heading">
+                <h3>WorstGestalt</h3>
+                <div class="project-meta">
+                  <span class="version-tag"><span data-app-version="com.awesomenull.worstgestalt">2.0</span></span>
+                  <span>iOS 26/27</span>
+                </div>
+              </div>
+            </div>
+            <p class="project-desc">
+              On-device MobileGestalt editor for iOS 26/27. Toggle Dynamic Island, Always-On Display, boot chime, and other hidden device flags without a jailbreak.
+            </p>
+            <div class="project-links">
+              <a class="text-link" id="link-wg-releases" href="https://github.com/GoldensHQ/worstgestalt/releases/latest" target="_blank" rel="noopener noreferrer">Releases →</a>
+              <a class="text-link text-link-muted" id="link-wg-repo" href="https://github.com/GoldensHQ/worstgestalt" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="altsource" aria-labelledby="altsource-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="altsource-title">AltStore &amp; SideStore Source</h2>
+          <p>Install and automatically keep GoldensHQ iOS apps up to date using our official source feed.</p>
+        </div>
+
+        <div class="source-panel">
+          <div class="source-actions">
+            <a class="btn btn-primary" id="btn-add-altstore" href="altstore://add-source?url=https://goldenshq.github.io/apps.json">Add to AltStore</a>
+            <a class="btn btn-secondary" id="btn-add-sidestore" href="sidestore://source?url=https://goldenshq.github.io/apps.json">Add to SideStore</a>
+            <a class="btn btn-ghost" id="btn-view-json" href="apps.json">View apps.json</a>
+          </div>
+
+          <div class="source-url-bar">
+            <code id="source-url-text">https://goldenshq.github.io/apps.json</code>
+            <button class="btn btn-secondary btn-sm" id="copy-source-btn" type="button">Copy URL</button>
+          </div>
+
+          <div class="source-apps-list">
+            <div class="source-app-item">
+              <div class="source-app-head">
+                <img src="assets/icons/henge-beta3.png" alt="Henge Remastered" width="36" height="36">
+                <div>
+                  <div class="source-app-title">Henge Remastered</div>
+                  <div class="source-app-version">0.3.0 (beta 3)</div>
+                </div>
+              </div>
+              <div class="source-app-meta" data-app-meta="com.goldenshq.henge">iOS 17.0+</div>
+              <a class="source-app-dl" id="dl-henge" data-app-download="com.goldenshq.henge" href="https://github.com/GoldensHQ/HengeRemastered/releases/download/0.3.0-beta.3/Henge.ipa">Download IPA →</a>
+            </div>
+
+            <div class="source-app-item">
+              <div class="source-app-head">
+                <img src="assets/icons/goldennugget.png" alt="GoldenNugget Mobile" width="36" height="36">
+                <div>
+                  <div class="source-app-title">GoldenNugget Mobile</div>
+                  <div class="source-app-version">9.7.10</div>
+                </div>
+              </div>
+              <div class="source-app-meta" data-app-meta="com.awesomenull.goldennugget">iOS 26.0+</div>
+              <a class="source-app-dl" id="dl-gnm" data-app-download="com.awesomenull.goldennugget" href="https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.10/GoldenNuggetMobile.ipa">Download IPA →</a>
+            </div>
+
+            <div class="source-app-item">
+              <div class="source-app-head">
+                <img src="assets/icons/worstgestalt.png" alt="WorstGestalt" width="36" height="36">
+                <div>
+                  <div class="source-app-title">WorstGestalt</div>
+                  <div class="source-app-version">2.0</div>
+                </div>
+              </div>
+              <div class="source-app-meta" data-app-meta="com.awesomenull.worstgestalt">iOS 26.0+</div>
+              <a class="source-app-dl" id="dl-wg" data-app-download="com.awesomenull.worstgestalt" href="https://github.com/GoldensHQ/worstgestalt/releases/download/2.0/worsegestalt.ipa">Download IPA →</a>
+            </div>
+          </div>
+
+          <ul class="source-notes">
+            <li>Henge Remastered requires iOS 17+. GoldenNugget Mobile and WorstGestalt require iOS 26+.</li>
+            <li>IPAs are unsigned; AltStore and SideStore sign them automatically during installation.</li>
+            <li>Source feeds: <a href="apps.json">apps.json</a> (primary) and <a href="altstore.json">altstore.json</a> (mirror).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="tools-title">Ecosystem &amp; Developer Tools</h2>
+          <p>Libraries, community catalogs, and utilities powering GoldensHQ apps.</p>
+        </div>
+
+        <div class="tools-grid">
+          <a class="tool-card" id="tool-presets" href="https://goldenshq.github.io/GoldenNugget-Presets/" target="_blank" rel="noopener noreferrer">
+            <div class="tool-card-title">
+              <span>Community Presets</span>
+              <span class="tool-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>Browse and share curated tweak configurations for GoldenNugget.</p>
+          </a>
+
+          <a class="tool-card" id="tool-template-builder" href="https://github.com/GoldensHQ/GoldenNugget-TemplateBuilder" target="_blank" rel="noopener noreferrer">
+            <div class="tool-card-title">
+              <span>Template Builder</span>
+              <span class="tool-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>Create .batter templates with switches, sliders, and previews without writing JSON.</p>
+          </a>
+
+          <a class="tool-card" id="tool-simpleidevice" href="https://github.com/GoldensHQ/simpleidevice" target="_blank" rel="noopener noreferrer">
+            <div class="tool-card-title">
+              <span>simpleidevice</span>
+              <span class="tool-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>Core device communication library behind GoldenNugget and xbuild.</p>
+          </a>
+
+          <a class="tool-card" id="tool-xbuild" href="https://github.com/GoldensHQ/xbuild" target="_blank" rel="noopener noreferrer">
+            <div class="tool-card-title">
+              <span>xbuild</span>
+              <span class="tool-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>Cross-platform Xcode alternative powered by simpleidevice.</p>
+          </a>
+
+          <a class="tool-card" id="tool-wallpapers" href="https://github.com/GoldensHQ/wallpaper-repo" target="_blank" rel="noopener noreferrer">
+            <div class="tool-card-title">
+              <span>Wallpaper Repo</span>
+              <span class="tool-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>Wallpaper repository for GoldenNugget Desktop and Mobile.</p>
+          </a>
+
+          <a class="tool-card" id="tool-goldenrestore" href="https://github.com/GoldensHQ/GoldenRestore" target="_blank" rel="noopener noreferrer">
+            <div class="tool-card-title">
+              <span>GoldenRestore</span>
+              <span class="tool-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>Companion restore tooling maintained by the GoldensHQ team.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <span>GoldensHQ — Open-source iOS projects</span>
+      <div class="footer-links">
+        <a id="footer-github" href="https://github.com/GoldensHQ" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a id="footer-gn" href="https://github.com/GoldensHQ/GoldenNugget" target="_blank" rel="noopener noreferrer">GoldenNugget</a>
+        <a id="footer-apps-json" href="apps.json">apps.json</a>
+        <a id="footer-altstore-json" href="altstore.json">altstore.json</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
