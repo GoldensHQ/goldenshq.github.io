@@ -60,6 +60,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "10.3.1",
+          "buildVersion": "18",
+          "date": "2027-01-02",
+          "localizedDescription": "GoldenNugget Mobile 10.3.1 — Add UI for iPads",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3.1/GoldenNuggetMobile.ipa",
+          "size": 10822650,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "10.3",
           "buildVersion": "17",
           "date": "2027-01-01",
